@@ -38,6 +38,10 @@ export async function findUserById(id: string): Promise<UserDocument | null> {
   return getDatabase().collection<UserDocument>('users').findOne({ _id: new ObjectId(id) });
 }
 
+export async function findUserByTelegramId(telegramId: string): Promise<UserDocument | null> {
+  return getDatabase().collection<UserDocument>('users').findOne({ telegramId });
+}
+
 export async function setDailyLimit(userId: ObjectId, limitSantim: number): Promise<boolean> {
   const result = await getDatabase().collection<UserDocument>('users').updateOne(
     { _id: userId, dailyLimitSantim: { $gte: Long.fromNumber(limitSantim) } },
