@@ -29,7 +29,7 @@ function santimToInput(value: string): string {
 }
 
 function App() {
-  const [tab, setTab] = useState<Tab>('games');
+  const [tab, setTab] = useState<Tab>(() => new URLSearchParams(window.location.search).get('view') === 'wallet' ? 'wallet' : 'games');
   const [game, setGame] = useState<Game>('lottery');
   const [rounds, setRounds] = useState<Round[]>([]);
   const [results, setResults] = useState<DrawResult[]>([]);
