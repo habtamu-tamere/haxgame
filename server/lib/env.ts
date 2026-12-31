@@ -18,7 +18,7 @@ const schema = z.object({
   CHAPA_RETURN_URL: z.string().url().optional(),
   TELEBIRR_DEPOSIT_NUMBER: z.string().default('0941016936'),
   CBE_DEPOSIT_ACCOUNT: z.string().default('1000332273648'),
-  APP_BASE_URL: z.string().url().default('http://localhost:3001'),
+  APP_BASE_URL: z.string().url().default('http://localhost:10000'),
   ADMIN_TELEGRAM_IDS: z.string().default(''),
   RESPONSIBLE_GAMING_DEFAULT_DAILY_LIMIT_SANTIM: z.coerce.number().int().positive().default(100000)
 });
