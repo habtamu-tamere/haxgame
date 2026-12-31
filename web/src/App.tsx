@@ -225,14 +225,14 @@ function App() {
   return (
     <main className="app-shell">
       <header className="topbar">
-        <a className="brand" href="#" aria-label="LuckyDraw home"><span className="brand-mark">L</span><span>lucky<span className="brand-light">draw</span></span></a>
+        <a className="brand" href="#" aria-label="Haxgames home"><span className="brand-mark">L</span><span>lucky<span className="brand-light">draw</span></span></a>
         <div className="profile-chip"><span className="online-dot" />{userName}</div>
       </header>
 
       <section className="welcome">
         <div>
-          <p className="eyebrow">YOUR NEXT MOMENT</p>
-          <h1>Small picks.<br /><span>Big possibilities.</span></h1>
+          {/* <p className="eyebrow">YOUR NEXT MOMENT</p>
+          <h1>Small picks.<br /><span>Big possibilities.</span></h1> */}
           <p className="welcome-copy">Your games, your pace. Play thoughtfully.</p>
         </div>
         <div className="balance-card">
