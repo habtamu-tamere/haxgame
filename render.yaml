@@ -42,15 +42,15 @@ services:
       - key: NODE_ENV
         value: production
       - key: APP_BASE_URL
-        value: https://lottery-mini-app.onrender.com
+        value: https://haxgame.onrender.com
       - key: TELEGRAM_MINI_APP_URL
-        value: https://lottery-mini-app.onrender.com
+        value: https://haxgame.onrender.com
       - key: TELEGRAM_WEBHOOK_URL
-        value: https://lottery-mini-app.onrender.com/api/telegram/webhook
+        value: https://haxgame.onrender.com/api/telegram/webhook
       - key: CHAPA_WEBHOOK_URL
-        value: https://lottery-mini-app.onrender.com/api/payments/chapa/webhook
+        value: https://haxgame.com/api/payments/chapa/webhook
       - key: CHAPA_RETURN_URL
-        value: https://lottery-mini-app.onrender.com
+        value: https://haxgame.onrender.com
 
   - type: worker
     name: lottery-round-worker
@@ -64,5 +64,5 @@ services:
       - key: NODE_ENV
         value: production
       - key: APP_BASE_URL
-        value: https://lottery-mini-app.onrender.com
+        value: https://haxgame.onrender.com
 
